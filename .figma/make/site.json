@@ -1,0 +1,11 @@
+{
+  "title": "urban farming assistant",
+  "description": "Create and explore an interactive prototype to visualize ideas, test concepts, and share early designs.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
